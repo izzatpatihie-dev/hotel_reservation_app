@@ -92,8 +92,9 @@ class _SignupPageState extends State<SignupPage> {
             onPressed: () => Navigator.pushReplacementNamed(context, '/login'),
           ),
           const SizedBox(height: 18),
-          Row(
-            mainAxisAlignment: MainAxisAlignment.center,
+          Wrap(
+            alignment: WrapAlignment.center,
+            crossAxisAlignment: WrapCrossAlignment.center,
             children: [
               const Text(
                 'Already have an account?',
